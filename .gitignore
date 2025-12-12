@@ -5,3 +5,6 @@ __pycache__/
 .env
 faiss_index_news/
 chat_history.log
+dataset_preprocess/df_full.csv
+dataset_preprocess/output.csv
+dataset_preprocess/output_news.csv
