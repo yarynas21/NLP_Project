@@ -1,0 +1,7 @@
+.DS_Store
+
+venv/
+__pycache__/
+.env
+faiss_index_news/
+chat_history.log
